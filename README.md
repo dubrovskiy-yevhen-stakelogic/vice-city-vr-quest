@@ -1,5 +1,10 @@
 # Vice City VR for Meta Quest — source build kit
 
+> **Vice City VR for Meta Quest is a free, non-commercial mod by Yevhen Dubrovskyi.**
+> Forks and modified versions must credit the original author and link to
+> https://github.com/dubrovskiy-yevhen-stakelogic/vice-city-vr-quest, and must not be sold, paywalled or used to collect
+> donations. See [License](#license).
+
 > **NO APK IS PROVIDED. THIS IS A SOURCE-BUILD RELEASE.**
 >
 > On Windows, connect the Quest and double-click **`BUILD_AND_INSTALL.bat`**.
@@ -259,3 +264,20 @@ perform the documented build locally.
 This is an unofficial fan project. It is not affiliated with or endorsed by
 the publishers or developers of GTA Vice City, Meta, Khronos, Qualcomm or
 NVIDIA. All trademarks belong to their owners.
+
+## License
+
+Copyright (c) 2026 Yevhen Dubrovskyi. Vice City VR for Meta Quest is distributed under the
+[Vice City VR for Meta Quest Non-Commercial License](LICENSE). In short:
+
+- You may use, modify and share it, and your own versions of it, for free.
+- Every copy, fork, modified version, post, video or community page that
+  shares or promotes it must credit **Yevhen Dubrovskyi** and link to
+  https://github.com/dubrovskiy-yevhen-stakelogic/vice-city-vr-quest.
+- No commercial use: no selling, no paid or early-access builds, no Patreon,
+  Boosty or similar tiers, and no donations collected for this mod or for any
+  version based on it.
+
+Commercial use requires written permission from the author.
+
+Third-party components keep their own licenses, see [NOTICE.md](NOTICE.md).
