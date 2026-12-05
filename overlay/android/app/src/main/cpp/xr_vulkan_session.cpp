@@ -583,7 +583,7 @@ createInstance(android_app *app)
 	info.applicationInfo.applicationVersion = 1;
 	strcpy(info.applicationInfo.engineName, "reVC");
 	info.applicationInfo.engineVersion = 1;
-	info.applicationInfo.apiVersion = XR_CURRENT_API_VERSION;
+	info.applicationInfo.apiVersion = XR_API_VERSION_1_0;
 
 	XR_CHECK(xrCreateInstance(&info, &g.instance), "xrCreateInstance");
 	if(g.hasRefreshRateExt){
